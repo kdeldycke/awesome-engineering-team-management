@@ -236,7 +236,7 @@ Managers came in all form and shape, and the title and daily activities varies a
 
 - “10x developers (…) rapidly become 1x developers (or worse) if you don't let them make their own architectural choices” ([source](https://news.ycombinator.com/item?id=5496914)).
 
-- “Maybe we're all 10x developers after all. But led by 0.1x managers.”
+- “Maybe we're all 10x developers after all. But led by 0.1x managers.” — me
 
 - [7 absolute truths I unlearned as junior developer](https://monicalent.com/blog/2019/06/03/absolute-truths-unlearned-as-junior-developer/) - “1. I'm a senior developer; 2. Everyone writes tests; 3. We're so far behind everyone else (a.k.a. tech FOMO); 4. Code quality matters most; 5. Everything must be documented; 6. Technical debt is bad; 7. Seniority means being the best at programming”.
 
@@ -964,7 +964,7 @@ Here we are, at the intersection of power and influence lies the political game.
 
 - “Politics is how a middle manager runs interference and creates distractions to make sure you can't see over, around, or through them, and that the people behind them closer to the money can't see you.” ([source](https://news.ycombinator.com/item?id=22808280)).
 
-- “Middle management is the solution for companies that don't know how to make people both autonomous and aligned to the business goals.”
+- “Middle management is the solution for companies that don't know how to make people both autonomous and aligned to the business goals.” — me
 
 - [HiPPO FAQ](https://exp-platform.com/hippo/) - HiPPO stands for “Highest Paid Person's Opinion”, a trait of dysfunctional culture, in which power politics trumps data.
 
