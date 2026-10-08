@@ -856,6 +856,8 @@ General advice on how to convey meaning and clarity by mastering the style. If b
 
 - [Notes on Technical Writing](https://mkaz.blog/misc/notes-on-technical-writing/) - An effective list of do and don't when it comes to writing documentation.
 
+- [If You're House Is Still Available, Send Me an Email: Personality Influences Reactions to Written Errors in Email Messages](https://doi.org/10.1371/journal.pone.0149885) - How readers judge a writer on typos and on grammar errors (“grammos”), each according to their own personality: “Less agreeable people were more sensitive to grammos, while more conscientious and less open people were sensitive to typos.”
+
 ### Style
 
 Once you have the right structure and content thanks to advice above, you can now copy-edit and fine tune your style with the tools below.
