@@ -798,6 +798,8 @@ On mentoring, education and learning.
 
 - [What Medieval People Got Right About Learning](https://www.scotthyoung.com/blog/2019/06/07/apprenticeships/) - “Why apprenticeships beat classrooms”.
 
+- “Bloomberg has full-time staff who focus solely on training other employees in Python. I thought all corporate training was done incidentally as needed by experts in the company, or through freelance contractors.” ([source](https://ehmatthes.com/blog/pycon_2022_highlights/)).
+
 - [Developer Roadmaps](https://roadmap.sh/roadmaps) - 💸 Very high-level guides and paths to learn different practice and tools.
 
 ## Communication
