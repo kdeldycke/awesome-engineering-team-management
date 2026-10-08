@@ -1090,6 +1090,8 @@ A special case of re-org, that might take the form of inclusion, absorption or d
 
 <!--lint enable double-link-->
 
+- [Accident of an Airbus A340-600 during an engine test before its delivery](https://bea.aero/fileadmin/documents/docspa/2007/f-cj071115/pdf/f-cj071115.pdf#page=26) - A case of the above, in an accident report (in French). The test ran without wheel chocks, on the four engines at once, and the aircraft hit a wall. In a context of permanent industrial and commercial pressure, the absence of a system to detect and correct the drifts of the ground tests favoured a test outside of the established procedures.
+
 - [Steve Jobs explains - Why companies fail?](https://www.youtube.com/watch?v=B-fAinNDbQU&t=6s) - On how sales and marketing takes over product focused companies.
 
 - [The failure of Scaling Etsy](https://archive.ph/h07CR) - When a company lacks technical leadership: developers waste time in costly refactors, over-engineered systems, and ends up detached from the business and product.
