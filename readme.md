@@ -760,6 +760,8 @@ Time management and planning starts with estimates, but often degenerates into d
 
 - [Detecting Agile Bullshit](https://web.archive.org/web/20250601171312/https://media.defense.gov/2018/Oct/09/2002049591/-1/-1/0/DIB_DETECTING_AGILE_BS_2018.10.05.PDF) - US Department of Defense guide to detect software projects that are really using agile development versus those that are simply waterfall or spiral development in agile clothing (“agile-scrum-fall”).
 
+- [Waterfall](https://beza1e1.tuxen.de/waterfall.html) - The history of the methodology that everybody likes to laugh about. The 1970 paper it comes from warns that the one-pass sequence “is risky and invites failure”, then fixes it with iterations. The US Department of Defense made it a standard in 1985 anyway: “basically, they didn't read the second half of the paper”.
+
 - “The fundamental problem that drives most agile failures isn't in the team's execution, it's in the business' expectations. One side is signed up for incremental delivery, and one side is set up for a fixed scope and deadline and the result is misery.” ([source](https://news.ycombinator.com/item?id=20326074))
 
 - [Failed #SquadGoals - Spotify doesn't use "the Spotify model" and neither should you](https://www.jeremiahlee.com/posts/failed-squad-goals/) - “Why it didn't work? 1. Matrix management solved the wrong problem; 2. It fixated on team autonomy; 3. Collaboration was an assumed competency; 4. Mythology became difficult to change”.
