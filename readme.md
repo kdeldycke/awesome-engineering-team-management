@@ -836,6 +836,8 @@ The various forms of technical writing, their structure and target audience.
 
 General advice on how to convey meaning and clarity by mastering the style. If badly written, your documentation is likely to have poor usage and utility.
 
+- “Stripe strongly encourages writing for its own sake. So much so that they run their own press.” ([source](https://news.ycombinator.com/item?id=39405305)).
+
 - [How to Write a Technical Paper](https://pdfs.semanticscholar.org/441f/ac7c2020e1c8f0d32adffca697bbb8a198a1.pdf) - Serves as a guideline on how to write a good technical paper, in the form of a typical journal publication.
 
 - [Learning Technical Writing Using the Engineering Method](https://www.cs.tufts.edu/~nr/pubs/learn.pdf) - An alternative approach, involving a weekly meeting of a writing group. An interesting dynamic to gather feedback and experience.
