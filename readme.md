@@ -236,7 +236,7 @@ Managers came in all form and shape, and the title and daily activities varies a
 
 - “10x developers (…) rapidly become 1x developers (or worse) if you don't let them make their own architectural choices” ([source](https://news.ycombinator.com/item?id=5496914)).
 
-- “Maybe we're all 10x developers after all. But led by 0.1x managers.” — me
+- “Maybe we're all 10x developers after all. But led by 0.1x managers.” — me, 2020-09-30
 
 - [7 absolute truths I unlearned as junior developer](https://monicalent.com/blog/2019/06/03/absolute-truths-unlearned-as-junior-developer/) - “1. I'm a senior developer; 2. Everyone writes tests; 3. We're so far behind everyone else (a.k.a. tech FOMO); 4. Code quality matters most; 5. Everything must be documented; 6. Technical debt is bad; 7. Seniority means being the best at programming”.
 
@@ -764,7 +764,7 @@ Time management and planning starts with estimates, but often degenerates into d
 
 - “The fundamental problem that drives most agile failures isn't in the team's execution, it's in the business' expectations. One side is signed up for incremental delivery, and one side is set up for a fixed scope and deadline and the result is misery.” ([source](https://news.ycombinator.com/item?id=20326074))
 
-- “Maybe ERPs are the ultimate test of an agile culture. (…) Most ERP projects fail. (…) The reality requires the whole business to change: its processes, its workflows, its traditions. Therefore, only companies flexible enough can survive such deep transformations. Companies that are agile.” — me ([source](https://news.ycombinator.com/item?id=22245212)).
+- “Maybe ERPs are the ultimate test of an agile culture. (…) Most ERP projects fail. (…) The reality requires the whole business to change: its processes, its workflows, its traditions. Therefore, only companies flexible enough can survive such deep transformations. Companies that are agile.” — me, [2020-02-05](https://news.ycombinator.com/item?id=22245212).
 
 - [Failed #SquadGoals - Spotify doesn't use "the Spotify model" and neither should you](https://www.jeremiahlee.com/posts/failed-squad-goals/) - “Why it didn't work? 1. Matrix management solved the wrong problem; 2. It fixated on team autonomy; 3. Collaboration was an assumed competency; 4. Mythology became difficult to change”.
 
@@ -966,7 +966,7 @@ Here we are, at the intersection of power and influence lies the political game.
 
 - “Politics is how a middle manager runs interference and creates distractions to make sure you can't see over, around, or through them, and that the people behind them closer to the money can't see you.” ([source](https://news.ycombinator.com/item?id=22808280)).
 
-- “Middle management is the solution for companies that don't know how to make people both autonomous and aligned to the business goals.” — me
+- “Middle management is the solution for companies that don't know how to make people both autonomous and aligned to the business goals.” — me, 2016-03-17
 
 - [HiPPO FAQ](https://exp-platform.com/hippo/) - HiPPO stands for “Highest Paid Person's Opinion”, a trait of dysfunctional culture, in which power politics trumps data.
 
