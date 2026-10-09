@@ -236,7 +236,7 @@ Managers came in all form and shape, and the title and daily activities varies a
 
 - “10x developers (…) rapidly become 1x developers (or worse) if you don't let them make their own architectural choices” ([source](https://news.ycombinator.com/item?id=5496914)).
 
-- “Maybe we're all 10x developers after all. But led by 0.1x managers.” — me, 2020-09-30
+- “Maybe we're all 10x developers after all. But led by 0.1x managers.” — me, [2020-09-30](https://web.archive.org/web/20200930135619/https://twitter.com/kdeldycke/status/1311280334068219909)
 
 - [7 absolute truths I unlearned as junior developer](https://monicalent.com/blog/2019/06/03/absolute-truths-unlearned-as-junior-developer/) - “1. I'm a senior developer; 2. Everyone writes tests; 3. We're so far behind everyone else (a.k.a. tech FOMO); 4. Code quality matters most; 5. Everything must be documented; 6. Technical debt is bad; 7. Seniority means being the best at programming”.
 
