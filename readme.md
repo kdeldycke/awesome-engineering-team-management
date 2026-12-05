@@ -580,6 +580,8 @@ Whatever the technical stack, we are building systems first, and have to manage 
 
 - [Awesome Remote Job](https://github.com/lukasz-madon/awesome-remote-job) - Resources on working remotely, including job boards, coworking spaces, and a list of companies embracing the culture.
 
+- [Global Relocation & Salary Parity Dataset (2026)](https://github.com/Tivrin/global-relocation-and-salary-parity-2026) - Open CC-BY-4.0 dataset and zero-dependency CLI comparing purchasing-power-adjusted tech, AI, and finance compensation, housing, and effective tax rates across 36 global hubs.
+
 ## Meetings
 
 Two humans + a (virtual) room = a meeting.
