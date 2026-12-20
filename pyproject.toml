@@ -41,6 +41,18 @@ exclude = [
   # claude.ai sits behind a Cloudflare challenge that answers 403 to some
   # crawlers. The stock header of an agent instructions file links it.
   "^https://claude\\.ai/.*$",
+  # Medium also serves the blogs of its authors and publications from
+  # subdomains, which answer a link checker with 403 like medium.com.
+  "^https://[a-z0-9-]+\\.medium\\.com(/.*)?$",
+  # Browsers get these pages, but crawlers hit a bot challenge: Cloudflare for
+  # CEPR and ACM Queue, and a browser check page for Unsplash.
+  "^https://cepr\\.org/.*$",
+  "^https://queue\\.acm\\.org/.*$",
+  "^https://unsplash\\.com/.*$",
+  # Open Library resets or times out the requests of a link checker, and
+  # elidedbranches.com answers CI runners with 429 Too Many Requests.
+  "^https://openlibrary\\.org/.*$",
+  "^https://www\\.elidedbranches\\.com/.*$",
 ]
 
 [tool.gitleaks.extend]
